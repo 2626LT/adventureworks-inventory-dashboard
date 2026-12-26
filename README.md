@@ -1,2 +1,2 @@
-# PowerBI---Inventory-Dashboard
+# PowerBI: Inventory Dashboard
 asd
