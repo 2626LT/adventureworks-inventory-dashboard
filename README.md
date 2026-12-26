@@ -2,7 +2,7 @@
 
 Dataset Source: https://learn.microsoft.com/en-us/sql/samples/adventureworks-install-configure?view=sql-server-ver17&tabs=ssms (OLTP AdventureWorks2025.bak)
 
-AdventureWork dataset is a fictional dataset shared by Microsoft. I used this dataset because its database structure is closer to a real-world business than the other datasets I found.
+AdventureWork dataset is a fictional dataset shared by Microsoft. I used this dataset because its database structure is close to a real-world business.
 
 This inventory dashboard was created to monitors product stock levels, especially to flag products that are in:
 - Low Stock
