@@ -11,16 +11,16 @@ This inventory dashboard was created to monitor product stock levels, especially
 
 In real life FMCG business, the stock level depends on the average monthly sales (AMS) of the past N (3/6/12) months instead of a fixed safety reorder point. This allows a flexible reorder point because it is always based on the latest product sales trend.
 
+## Tools
+- SQL Server (SSMS, T-SQL): Data extraction and preparation
+- PowerBI: ETL with Power Query (native SQL queries and data transformations), data modelling and DAX
+
 ## Dashboard
 <img width="1454" height="813" alt="image" src="https://github.com/user-attachments/assets/d667215a-5ecf-4772-9ba7-686aa459e38d" />
 
 
 ## Data Model
 <img width="1149" height="796" alt="image" src="https://github.com/user-attachments/assets/80cc91d3-6771-4a0e-9cb6-c8fe4eff2f41" />
-
-## Tools
-- SQL Server (SSMS, T-SQL): Data extraction and preparation
-- PowerBI: ETL with Power Query (native SQL queries and data transformations), data modelling and DAX
 
 ## Possible Improvement & Complexity:
 1) Purchase Order: In real life scenario, some low stock products may already have a purchase order created, with the goods on the way from vendor. Thus, the "low stock" status could be misleading if PO is not included into consideration. (This is not shown in this dashboard because purchase order data in AdventureWorks dataset does not make sense and could not be shown appropriately in a dashboard)
