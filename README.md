@@ -19,7 +19,8 @@ In real life FMCG business, the stock level depends on the average monthly sales
 <img width="1149" height="796" alt="image" src="https://github.com/user-attachments/assets/80cc91d3-6771-4a0e-9cb6-c8fe4eff2f41" />
 
 
-## Possible Improvement:
+## Possible Improvement & Complexity:
 1) Purchase Order: In real life scenario, some low stock products may already have a purchase order created, with the goods on the way from vendor. Thus, the "low stock" status could be misleading if PO is not included into consideration. (This is not shown in this dashboard because purchase order data in AdventureWorks dataset does not make sense and could not be shown appropriately in a dashboard)
 2) SKUs: Each products can have different batches of SKUs. (AdventureWorks does not break products down into different SKUs)
 3) Location diversity: In real world business, stock stored in each specific location is recorded properly. Even damage or expired goods returned to a specific location is properly recorded. The business should be aware of the current stock quantity in each location.
+4) Division or permission diversity: When managing a company, it is common to set up access permission. For example, Department A may only view certain products that are stored in certain warehouse or locations. To store this permission data, there might be `product_division` and `location_division` tables to map the permission, which increase the complexity of the data model. A bridge table might be used in the data model in this case.
