@@ -5,7 +5,7 @@ with distinct_ym as (
 select
 	DISTINCT FORMAT([date], 'yyyy-MM') as ym
   from [AdventureWorks2025].[dbo].[date_dimension]
-  where date <= @Today
+  where date <= dateadd(month,-1,@Today)
 ),
 
 ams3 AS (
